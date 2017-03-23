@@ -1,0 +1,1 @@
+* git push origin +master - force push (non-fast-forward)
