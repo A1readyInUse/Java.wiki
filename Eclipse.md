@@ -5,6 +5,7 @@
 * ALT+F - format
 * ALT+Z - toggle block selection
 
+* CTRL+H - search file
 * CTRL+J - find previous
 * CTRL+ENTER - rename(refactoring)
 * CTRL+DOWN - go to next member
