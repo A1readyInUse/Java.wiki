@@ -1,6 +1,5 @@
 # Hot-key
 
-* ALT+C - toggle comment
 * ALT+D - delete line
 * ALT+F - format
 * ALT+Z - toggle block selection
