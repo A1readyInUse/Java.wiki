@@ -1,3 +1,5 @@
+# Hot-key
+
 * ALT+C - toggle comment
 * ALT+D - delete line
 * ALT+F - format
@@ -9,3 +11,8 @@
 * CTRL+UP - go to previous member
 * CTRL+SHIFT+L - to lower case
 * CTRL+SHIFT+U - to upper case
+
+
+# Plug-in
+
+* Eclipse Class Decompiler
