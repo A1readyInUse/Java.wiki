@@ -3,6 +3,7 @@
 * ALT+D - delete line
 * ALT+F - format
 * ALT+Z - toggle block selection
+* ALT+INSERT - generate getters and setters
 
 * CTRL+H - search file
 * CTRL+J - find previous
