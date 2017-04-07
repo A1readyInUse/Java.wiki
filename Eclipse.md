@@ -6,9 +6,11 @@
 * ALT+INSERT - generate getters and setters
 
 * CTRL+H - search file
-* CTRL+J - find previous
+* CTRL+J - find previous]
 * CTRL+ENTER - rename(refactoring)
 * CTRL+DOWN - go to next member
+* CTRL+TAB - next editor
+* CTRL+SHIFT+TAB - previous editor
 * CTRL+UP - go to previous member
 * CTRL+SHIFT+L - to lower case
 * CTRL+SHIFT+U - to upper case
